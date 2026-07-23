@@ -1,0 +1,101 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#wrapper{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 30px;
+}
+
+.div{
+    width: 320px;
+    height: 650px;   
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 20px;
+    background: #2563eb;
+    border-radius: 20px;
+    color: white;
+}
+
+.img{
+    width: 100%;
+    height: 250px;
+    object-fit: contain; 
+    background: white;
+    border-radius: 15px;
+    padding: 10px;
+}
+
+.clr{
+    color: #f1f1f1;
+    font-size: 22px;
+    font-weight: bold;
+    height: 55px;         
+    overflow: hidden;
+}
+
+h3{
+    height: 25px;
+    overflow: hidden;
+}
+
+h4{
+    height: 45px;
+    overflow: hidden;
+}
+
+p{
+    height: 40px;
+    overflow: hidden;
+    color: #ddd;
+}
+
+.btn{
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+    background: black;
+    color: white;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.btn:hover{
+    background: rgb(134, 133, 133);
+}
+
+.input{
+    border-radius: 20px;
+    border: 2px solid blue;
+    width: 400px;
+   height: 40px;
+   text-align: center;
+}
+
+.Sort{
+     border-radius: 20px;
+    border: 2px solid blue;
+    width: 100px;
+   height: 40px;
+   text-align: center;
+   background-color: black;
+   color: white;
+
+}
+
+
+.divbe{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+    gap: 50px  ;
+}
